@@ -2,7 +2,7 @@
 
 A simple currency converter that converts between multiple currencies with instant results.
 
-![Screenshot](./screenshot.png)
+![Screenshot](./screen.png)
 
 ## About
 
